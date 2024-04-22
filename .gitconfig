@@ -1,0 +1,31 @@
+[user]
+    name = Md Imran Akhtar
+    email = aitrendz07@gmail.com
+
+[core]
+    editor = vim
+    autocrlf = input
+
+[color]
+    ui = auto
+
+[pull]
+    rebase = false
+
+[init]
+    defaultBranch = main
+
+[alias]
+    s = status
+    co = checkout
+    br = branch
+    cm = commit -m
+    lg = log --oneline --graph --decorate --all -20
+    ll = log --stat
+    unstage = reset HEAD --
+
+[push]
+    default = current
+
+[fetch]
+    prune = true
