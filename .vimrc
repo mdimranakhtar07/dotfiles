@@ -11,6 +11,7 @@ set cursorline
 set showcmd
 set wildmenu
 set laststatus=2
+set termguicolors
 
 " indent
 set expandtab
@@ -41,6 +42,17 @@ let mapleader=" "
 nnoremap <leader>w :w<CR>
 nnoremap <leader>q :q<CR>
 nnoremap <leader>h :noh<CR>
+nnoremap <leader>e :Explore<CR>
 
-" python specific
+" split navigation
+nnoremap <C-h> <C-w>h
+nnoremap <C-j> <C-w>j
+nnoremap <C-k> <C-w>k
+nnoremap <C-l> <C-w>l
+
+" python
 autocmd FileType python setlocal colorcolumn=100
+autocmd FileType python setlocal foldmethod=indent
+
+" markdown
+autocmd FileType markdown setlocal spell wrap linebreak
